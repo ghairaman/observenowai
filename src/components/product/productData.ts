@@ -10,12 +10,12 @@ import {
 } from "lucide-react";
 
 import heroDemoVideo from "@/assets/ObserveNow.AI-Demo.mp4";
-import contactsShot from "@/assets/product.jpeg";
-import uploadShot from "@/assets/enrich.png";
-import projectShot from "@/assets/productimg2.png";
-import structureShot from "@/assets/productimg3.png";
-import analyticsShot from "@/assets/productimg4.png";
-import teamShot from "@/assets/teammember.png";
+import contactsShot from "@/assets/contact management.png";
+import uploadShot from "@/assets/product 1.png";
+import projectShot from "@/assets/product 2.png";
+import structureShot from "@/assets/core offering 3.png";
+import analyticsShot from "@/assets/product 4.png";
+import teamShot from "@/assets/team management.png";
 import mobileShot from "@/assets/iphone-img.png";
 import addRemoveIcon from "@/assets/add&remove.svg";
 import activityMonitoringIcon from "@/assets/activity-monitoring.svg";

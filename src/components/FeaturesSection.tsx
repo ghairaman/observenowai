@@ -1,10 +1,10 @@
 // import { Play } from "lucide-react";
 import { motion } from "framer-motion";
 
-import FeatureImg1 from "@/assets/credits-allocation.mp4";
-import FeatureImg2 from "@/assets/prospecting.png";
+import FeatureImg1 from "@/assets/core offering 1.png";
+import FeatureImg2 from "@/assets/core offering 2.png";
 import FeatureImg4 from "@/assets/chrome-extension.mp4";
-import FeatureImg3 from "@/assets/contact.png";
+import FeatureImg3 from "@/assets/core offering 3.png";
 
 
 const features = [
@@ -76,7 +76,7 @@ const FeaturesSection = () => {
                 whileHover={{ scale: 1.02 }}
                 transition={{ type: "spring", stiffness: 300 }}
               >
-                <div className="bg-white rounded-2xl border-2 border-[#72339F]/30 shadow-[0_10px_30px_rgba(114,51,159,0.15)] hover:border-[#72339F] p-4">
+                <div className="aspect-video w-full bg-white rounded-2xl border-2 border-[#72339F]/30 shadow-[0_10px_30px_rgba(114,51,159,0.15)] hover:border-[#72339F] p-4">
                   {typeof feature.image === "string" && feature.image.endsWith(".mp4") ? (
                     <video
                       src={feature.image}
@@ -88,13 +88,13 @@ const FeaturesSection = () => {
                       disablePictureInPicture
                       controls={false}
                       onEnded={(event) => event.currentTarget.play()}
-                      className="max-w-full max-h-full object-contain rounded-xl"
+                      className="h-full w-full object-contain rounded-xl"
                     />
                   ) : (
                     <img
                       src={feature.image}
                       alt={feature.title}
-                      className="max-w-full max-h-full object-contain rounded-xl"
+                      className="h-full w-full object-contain rounded-xl"
                     />
                   )}
                 </div>
