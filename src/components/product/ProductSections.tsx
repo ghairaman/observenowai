@@ -126,10 +126,10 @@ export const ProductHeroSection = () => {
             className="btn-gradient text-primary-foreground shadow-violet"
           >
             <a
-              href="https://dashboard.observenow.ai/signup"
+              href="https://www.producthunt.com/products/observenow-ai?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-observenow-ai"
               className="flex items-center gap-2"
             >
-              START YOUR FREE TRIAL
+              CHECK IT OUT ON PRODUCT HUNT
               <ArrowRight className="h-4 w-4" />
             </a>
           </Button>

@@ -30,7 +30,7 @@ const socialLinks = [
   },
   {
     icon: Youtube,
-    url: "https://www.youtube.com/@Observenow-AI", 
+    url: "https://www.youtube.com/@Observenowai", 
     label: "Youtube",
   },
 ];
@@ -92,10 +92,19 @@ const Footer = () => {
           {/* Brand */}
           <div>
             <img
-  src={logo}
-  alt="Your Brand Name"
-  className="h-16 mb-4"
- />
+              src={logo}
+              alt="ObserveNow.ai"
+              className="h-16 mb-4"
+            />
+
+            <a
+              href="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1349932&theme=neutral&t=1796731265414"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-gradient product-hunt-btn mb-4 inline-flex items-center justify-center"
+            >
+              Find Us on Product Hunt
+            </a>
 
             <p className="text-black/60 text-sm w-full md:w-[320px] mb-6">
               From accurate data extraction to verified contacts, seamless
