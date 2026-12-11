@@ -98,7 +98,7 @@ const Footer = () => {
             />
 
             <a
-              href="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1349932&theme=neutral&t=1796731265414"
+              href="https://www.producthunt.com/products/observenow-ai"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-gradient product-hunt-btn mb-4 inline-flex items-center justify-center"
